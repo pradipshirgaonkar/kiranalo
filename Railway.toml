@@ -1,0 +1,6 @@
+[build]
+builder = "paketobuildpacks/builder:base"
+buildpacks = ["paketobuildpacks/python"]
+
+[run]
+command = "gunicorn core.wsgi:application --bind 0.0.0.0:$PORT"
